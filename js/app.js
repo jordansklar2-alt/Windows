@@ -21,24 +21,28 @@ const ACCENTS = [
 ];
 
 const APPS = [
-  { id: 'mail',      name: 'Outlook Mail', glyph: '✉', color: '#0072C6', size: 'wide',  type: 'generic' },
-  { id: 'phone',     name: 'Phone',        glyph: '📞', color: '#217346', size: 'medium', type: 'generic' },
-  { id: 'messaging', name: 'Messaging',    glyph: '💬', color: '#0078D3', size: 'medium', type: 'generic' },
-  { id: 'calendar',  name: 'Calendar',     glyph: '🗓', color: 'accent',  size: 'medium', type: 'generic', live: 'calendar' },
-  { id: 'photos',    name: 'Photos',       glyph: '🖼', color: '#B01E3C', size: 'medium', type: 'generic', live: 'photos' },
-  { id: 'calculator',name: 'Calculator',   glyph: '🧮', color: '#68217A', size: 'small',  type: 'calculator' },
-  { id: 'alarms',    name: 'Alarms',       glyph: '⏰', color: '#8764B8', size: 'small',  type: 'generic' },
-  { id: 'notes',     name: 'OneNote',      glyph: '📓', color: '#7719AA', size: 'small',  type: 'notes' },
-  { id: 'camera',    name: 'Lumia Camera', glyph: '📷', color: '#5C2D91', size: 'small',  type: 'generic' },
-  { id: 'weather',   name: 'Weather',      glyph: '☀', color: '#00838F', size: 'wide',  type: 'weather', live: 'weather' },
-  { id: 'people',    name: 'People',       glyph: '👥', color: '#7E3F98', size: 'medium', type: 'generic' },
-  { id: 'store',     name: 'Store',        glyph: '🛍', color: '#005A9E', size: 'medium', type: 'generic' },
-  { id: 'news',      name: 'MSN News',     glyph: '📰', color: '#018574', size: 'wide',  type: 'generic', live: 'news' },
-  { id: 'edge',      name: 'Microsoft Edge', glyph: '🌐', color: '#1263AA', size: 'medium', type: 'generic' },
-  { id: 'music',     name: 'Groove Music', glyph: '🎵', color: '#C30052', size: 'medium', type: 'generic' },
-  { id: 'maps',      name: 'Maps',         glyph: '🗺', color: '#00709F', size: 'small',  type: 'generic' },
-  { id: 'xbox',      name: 'Xbox',         glyph: '🎮', color: '#107C10', size: 'small',  type: 'generic' },
-  { id: 'settings',  name: 'Settings',     glyph: '⚙', color: '#4A4A4A', size: 'small',  type: 'settings' },
+  { id: 'clock',     name: 'Clock',        glyph: '⏰', color: 'accent',  size: 'wide',   type: 'generic', live: 'clock',   group: 'glance' },
+  { id: 'mail',      name: 'Outlook Mail', glyph: '✉', color: '#0072C6', size: 'medium', type: 'generic', group: 'glance' },
+  { id: 'calendar',  name: 'Calendar',     glyph: '🗓', color: 'accent',  size: 'medium', type: 'generic', live: 'calendar', group: 'glance' },
+  { id: 'phone',     name: 'Phone',        glyph: '📞', color: '#217346', size: 'medium', type: 'generic', group: 'glance' },
+  { id: 'messaging', name: 'Messaging',    glyph: '💬', color: '#0078D3', size: 'medium', type: 'generic', group: 'glance' },
+  { id: 'weather',   name: 'Weather',      glyph: '☀', color: '#00838F', size: 'wide',   type: 'weather', live: 'weather', group: 'glance' },
+  { id: 'photos',    name: 'Photos',       glyph: '🖼', color: '#B01E3C', size: 'medium', type: 'generic', live: 'photos',  group: 'glance' },
+  { id: 'people',    name: 'People',       glyph: '👥', color: '#7E3F98', size: 'medium', type: 'generic', group: 'glance' },
+
+  { id: 'news',      name: 'MSN News',     glyph: '📰', color: '#018574', size: 'wide',   type: 'generic', live: 'news',    group: 'play' },
+  { id: 'edge',      name: 'Microsoft Edge', glyph: '🌐', color: '#1263AA', size: 'medium', type: 'generic', group: 'play' },
+  { id: 'store',     name: 'Store',        glyph: '🛍', color: '#005A9E', size: 'medium', type: 'generic', group: 'play' },
+  { id: 'music',     name: 'Groove Music', glyph: '🎵', color: '#C30052', size: 'medium', type: 'generic', group: 'play' },
+  { id: 'onedrive',  name: 'OneDrive',     glyph: '☁', color: '#094AB2', size: 'medium', type: 'generic', group: 'play' },
+  { id: 'calculator',name: 'Calculator',   glyph: '🧮', color: '#68217A', size: 'small',  type: 'calculator', group: 'play' },
+  { id: 'alarms',    name: 'Alarms',       glyph: '⏰', color: '#8764B8', size: 'small',  type: 'generic', group: 'play' },
+  { id: 'notes',     name: 'OneNote',      glyph: '📓', color: '#7719AA', size: 'small',  type: 'notes',   group: 'play' },
+  { id: 'camera',    name: 'Lumia Camera', glyph: '📷', color: '#5C2D91', size: 'small',  type: 'generic', group: 'play' },
+  { id: 'maps',      name: 'Maps',         glyph: '🗺', color: '#00709F', size: 'small',  type: 'generic', group: 'play' },
+  { id: 'xbox',      name: 'Xbox',         glyph: '🎮', color: '#107C10', size: 'small',  type: 'generic', group: 'play' },
+  { id: 'skype',     name: 'Skype',        glyph: '🆂', color: '#00AFF0', size: 'small',  type: 'generic', group: 'play' },
+  { id: 'settings',  name: 'Settings',     glyph: '⚙', color: '#4A4A4A', size: 'small',  type: 'settings', group: 'play' },
 ];
 
 const HEADLINES = [
@@ -93,6 +97,11 @@ function tickClock() {
   $('lockTime').textContent = hm;
   $('lockDate').textContent = now.toLocaleDateString([], { weekday: 'long', month: 'long', day: 'numeric' });
   $('acDate').textContent = now.toLocaleDateString([], { weekday: 'long', month: 'long', day: 'numeric' });
+  const clockFace = document.querySelector('.tile[data-app="clock"] .face.front .t-content');
+  if (clockFace) {
+    clockFace.innerHTML = '<div class="lv-row"><span class="lv-big">' + hm + '</span></div>' +
+      '<div class="lv-sub">' + now.toLocaleDateString([], { weekday: 'long', month: 'long', day: 'numeric' }) + '</div>';
+  }
   const calFace = document.querySelector('.tile[data-app="calendar"] .face.front .t-content');
   if (calFace) {
     calFace.innerHTML = '<div class="lv-row"><span class="lv-big">' + now.getDate() + '</span>' +
@@ -103,25 +112,36 @@ function tickClock() {
 
 /* ============================= tiles ============================= */
 
+const TILE_GROUPS = [
+  ['glance', 'Life at a glance'],
+  ['play', 'Play and explore'],
+];
+
 function buildTiles() {
   const grid = $('tileGrid');
   grid.innerHTML = '';
-  for (const app of APPS) {
-    const tile = document.createElement('div');
-    tile.className = 'tile s-' + app.size;
-    tile.dataset.app = app.id;
-    tile.style.background = app.color === 'accent' ? 'var(--accent)' : app.color;
-    const glyphHTML = app.live
-      ? '<div class="t-content"></div>'
-      : '<span class="t-glyph">' + app.glyph + '</span>';
-    tile.innerHTML =
-      '<div class="faces">' +
-        '<div class="face front">' + glyphHTML + '<span class="t-name">' + app.name + '</span></div>' +
-        '<div class="face back"></div>' +
-      '</div>';
-    if (app.id === 'mail') tile.insertAdjacentHTML('beforeend', '<span class="t-badge">' + state.mailCount + '</span>');
-    tile.addEventListener('click', () => openApp(app.id));
-    grid.appendChild(tile);
+  for (const [key, label] of TILE_GROUPS) {
+    const head = document.createElement('div');
+    head.className = 'group-label';
+    head.textContent = label;
+    grid.appendChild(head);
+    for (const app of APPS.filter((a) => a.group === key)) {
+      const tile = document.createElement('div');
+      tile.className = 'tile s-' + app.size;
+      tile.dataset.app = app.id;
+      tile.style.background = app.color === 'accent' ? 'var(--accent)' : app.color;
+      const glyphHTML = app.live
+        ? '<div class="t-content"></div>'
+        : '<span class="t-glyph">' + app.glyph + '</span>';
+      tile.innerHTML =
+        '<div class="faces">' +
+          '<div class="face front">' + glyphHTML + '<span class="t-name">' + app.name + '</span></div>' +
+          '<div class="face back"></div>' +
+        '</div>';
+      if (app.id === 'mail') tile.insertAdjacentHTML('beforeend', '<span class="t-badge">' + state.mailCount + '</span>');
+      tile.addEventListener('click', () => openApp(app.id));
+      grid.appendChild(tile);
+    }
   }
 }
 
@@ -164,7 +184,7 @@ function applyLiveFace(app, faceEl, content) {
 }
 
 function liveTick() {
-  const liveApps = APPS.filter((a) => a.live && a.live !== 'calendar');
+  const liveApps = APPS.filter((a) => a.live && a.live !== 'calendar' && a.live !== 'clock');
   const app = liveApps[state.mailIdx % liveApps.length];
   state.mailIdx++;
   liveState.step++;
