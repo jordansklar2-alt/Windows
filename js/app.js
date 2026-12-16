@@ -826,4 +826,8 @@ document.addEventListener('click', (e) => {
   if (b.classList.contains('visible') && !b.contains(e.target)) b.classList.remove('visible');
 });
 
+if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
+  navigator.serviceWorker.register('sw.js').catch(() => {});
+}
+
 init();
