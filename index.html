@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Windows 10 Mobile Launcher</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="phone">
+  <div class="screen" id="screen">
+
+    <div id="statusbar">
+      <span id="carrier">MISTRAL</span>
+      <span class="sb-right">
+        <span class="sb-signal"><i></i><i></i><i></i><i></i></span>
+        <svg class="sb-wifi" viewBox="0 0 16 12" width="14" height="11"><path d="M8 10.5 1 4a10 10 0 0 1 14 0Z" fill="#fff"/><path d="M8 10.5 3.6 6.3a6.5 6.5 0 0 1 8.8 0Z" fill="#000" opacity=".35"/></svg>
+        <span id="sbBattery" class="sb-batt"><i></i></span>
+        <span id="sbTime">12:34</span>
+      </span>
+    </div>
+
+    <div id="lockscreen">
+      <div class="lock-notifications">
+        <div class="lock-note"><span class="ln-glyph" style="background:#0072C6">✉</span><span>Outlook Mail — 3 new messages</span></div>
+        <div class="lock-note"><span class="ln-glyph" style="background:#1D9E3F">💬</span><span>Messages — Jordan: "did you try the launcher?"</span></div>
+        <div class="lock-note"><span class="ln-glyph" style="background:#767676">🗓</span><span>Calendar — Design sync at 3:00 PM</span></div>
+      </div>
+      <div class="lock-bottom">
+        <div id="lockTime">12:34</div>
+        <div id="lockDate">Friday, January 1</div>
+        <div class="lock-hint" id="lockHint">swipe up to unlock</div>
+      </div>
+    </div>
+
+    <div id="pinscreen">
+      <div class="pin-top">
+        <div class="pin-avatar" id="pinAvatar">J</div>
+        <div class="pin-name">Jordan</div>
+        <div class="pin-dots" id="pinDots"></div>
+        <div class="pin-error" id="pinError"></div>
+      </div>
+      <div class="pinpad" id="pinpad"></div>
+      <div class="pin-hint">Demo PIN: 1234</div>
+    </div>
+
+    <div id="homescreen">
+      <div id="startscreen">
+        <div class="tile-grid" id="tileGrid"></div>
+      </div>
+      <div id="applist">
+        <div class="al-header">
+          <input id="alSearch" type="text" placeholder="Search apps" autocomplete="off">
+        </div>
+        <div class="al-scroll" id="alScroll"></div>
+      </div>
+    </div>
+
+    <div id="appscreen">
+      <div id="appSplash"><span id="appSplashGlyph"></span></div>
+      <div id="appContent"></div>
+    </div>
+
+    <div id="searchscreen">
+      <div class="ss-header">
+        <input id="ssInput" type="text" placeholder="Search the web and apps" autocomplete="off">
+      </div>
+      <div class="ss-results" id="ssResults"></div>
+    </div>
+
+    <div id="actioncenter">
+      <div class="ac-header">
+        <span class="ac-date" id="acDate">Friday, January 1</span>
+        <span class="ac-batt" id="acBatt">87%</span>
+      </div>
+      <div class="ac-quick" id="acQuick"></div>
+      <div class="ac-notes" id="acNotes"></div>
+      <div class="ac-footer"><button id="acClear">clear all</button></div>
+    </div>
+
+    <div id="banner"><span class="ln-glyph" id="bannerGlyph"></span><span id="bannerText"></span></div>
+
+    <div id="keyboard">
+      <div class="kb-suggestions" id="kbSuggestions"></div>
+      <div class="kb-rows" id="kbRows"></div>
+    </div>
+
+    <div id="navbar">
+      <button id="navBack" aria-label="Back"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M15 4 7 12l8 8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button id="navHome" aria-label="Start"><span class="winlogo"><i></i><i></i><i></i><i></i></span></button>
+      <button id="navSearch" aria-label="Search"><svg viewBox="0 0 24 24" width="20" height="20"><circle cx="10.5" cy="10.5" r="6" fill="none" stroke="#fff" stroke-width="2.2"/><path d="m15.5 15.5 4.5 4.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+    </div>
+
+    <div id="shutdown"><div>Goodbye</div><span>tap anywhere to power on</span></div>
+
+  </div>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>
